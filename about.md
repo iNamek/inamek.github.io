@@ -60,34 +60,49 @@
 **Associate professor (docent), licensed clinical psychologist, PhD**  
 Stockholm, Sweden  
 
-I work at **Karolinska University Hospital** as an operations developer (verksam,hetsutvecklare), focusing on the implementation of clinical AI and digitalization. 
+I work as an operations developer (verksamhetsutvecklare) at **Karolinska University Hospital**, focusing on clinical digitalization and AI. My role sits at the intersection between the clinical units and the hospital's IT organization, translating clinical needs into solutions, with the goal of implementations that create real value for healthcare professionals and patients.
 
-I have a research affiliation at the Department of Clinical Neuroscience at <a href="https://ki.se/en/people/mike-kemani">**Karolinska Institutet**</a>. I have a background as a manager in healthcare, focusing on the application and implementation of psychological assessment and intervention within healthcare. I also have a research background in the field of behavioral medicine, and the management of chronic pain. 
+I have a research affiliation at the Department of Clinical Neuroscience at <a href="https://ki.se/en/people/mike-kemani">**Karolinska Institutet**</a>, where my research focuses on digital and behavioral interventions in healthcare, and I currently co-supervise doctoral projects on internet-based treatment for chronic pain in youth and AI-supported stroke rehabilitation.
 
-Currently, I’m exploring how I can deepen my understanding of **AI safety, AI ethics and the mitigation of differnt aspects of AI risk**.
+Before my current role, I worked for about ten years as a clinical psychologist and seven years as a first-line manager at a multidisciplinary behavioral medicine clinic at Karolinska, receiving referrals regionally and nationally for the assessment and treatment of children, adolescents and adults. There, I led the implementation of evidence-based internet-delivered psychological treatments, for example for chronic pain, bringing them from research into routine care.
+
+I also hold a bachelor's degree in philosophy (formally in theoretical philosophy), with studies in both theoretical and practical philosophy. Over the past year, I have returned to philosophy more systematically, for example by taking a course in AI ethics (7.5 ECTS credits). I'm now exploring how I can contribute to **AI ethics, non-technical AI safety, and the intersection between AI and psychology**, drawing on my background in philosophy, psychology and research, and, in particular, my work with applied clinical AI and digitalization. I also hope to contribute through research to AI that creates real benefit, for example in healthcare.
 
 ---
 
 ## What I do {#what}
 
-**Clinical AI and digitalisation**  
-  - I support and facilitate the implementation of **clinical AI and digital applications and workflows** at Karolinska University Hospital. For example, this includes contributing to the implementation of AI medical scribes, the digitalization of neuropsychological assessment and Patient Reported Outcome Measures.
+**Clinical AI and digitalization**  
+I support and facilitate the implementation of **clinical AI and digital applications and workflows** at Karolinska University Hospital, for example:
+  - AI medical scribes
+  - Digitalization of neuropsychological assessment
+  - Patient-reported outcome measures (PROMs)
 
-**Ongoing research**  
-  - **Internet-based Acceptance and Commitment Therapy(ACT)** for longstanding pain in youth (doctoral project).
-    - Including the co-creation of digital Pain Science Education (PSE) based on **Question Based Learning (QBL)**.
-  - **AI-supported** and app-based stroke rehabilitation (doctoral project).
-  - Acceptance & Commitment Therapy for **Subjective Cognitive Decline (SCD)** (doctoral project).
+**Ongoing research** (as co-supervisor of doctoral projects)  
+  - **Internet-based Acceptance and Commitment Therapy (ACT)** for longstanding pain in youth, including the co-creation of digital Pain Science Education (PSE) based on **Question-Based Learning (QBL)**.
+  - **AI-supported** and app-based stroke rehabilitation.
+  - ACT for **Subjective Cognitive Decline (SCD)**.
+
+**AI ethics and AI safety**  
+  - I'm currently completing a course in **AI ethics** (7.5 ECTS credits). My course assignment examines the exchange between [Steven Pinker](https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/) and [Scott Alexander](https://www.astralcodexten.com/p/an-open-letter-to-steven-pinker-on) on AI risk, aiming to clarify where the tensions lie and what is at stake.
+  - Co-author of a manuscript on **AI and contextual behavioral science**.
+  - Exploring two manuscript collaborations:
+    - **AI alignment from a behaviorist perspective.** This is early-stage and exploratory work, and my thinking here is still very much in development.
+    - A manuscript grounded in **media research and questions of democracy**. We are exploring different angles, for example how the media has covered AI over the past five years, analyzed both descriptively and from a more normative perspective. I'm also curious about an agile, low-budget approach to this kind of research.
 
 ---
 
-## What I’m currently exploring {#curios-about} 
-I'm aiming to understand the arguments for and against existential risk from AI in the near and long-term in developing general, capable autonomous AI. Even though I do not have a technical background, I'm interested in acquiring a more overarching technical understanding of different AI architectures (with relevant depth) and the challenges and possibilities of technical AI alignment (with human values), based on these architectures. 
+## What I'm currently exploring {#curios-about}
+These are the questions that currently drive my reading and thinking:
 
-I also want to understand and contribute to how we can mitigate risks from powereful AI, while balancing the need to responsibly further develop and implement these systems to help us address the challenges humanity is facing.
+**AI risk.** What are the strongest arguments for and against catastrophic and existential risk from increasingly general, capable and autonomous AI, in both the near and the long term?
 
-Additionally, assuming we find a way to safely navigate the development and integration of such systems into society. How should we view such powerful systems, both in their digital and embodied states? For example, should they be granted moral agency, or patienthood? Should they have obligations? Should they be granted rights? If we can make things go well. what would such a world look like?
-   
+**Technical understanding.** Although I'm not a technical AI researcher, I want to build a solid conceptual understanding of different AI architectures, and of the challenges and possibilities of aligning them with human values.
+
+**Risk and benefit.** How can we mitigate risks from powerful AI while still responsibly developing and implementing systems that help address the challenges humanity faces?
+
+**Moral status.** If we manage to develop and integrate such systems safely, how should we view them, in both digital and embodied form? Should they be granted moral agency or moral patienthood, obligations or rights? And what would a world where things go well actually look like?
+
 ---
 
 ## Where to find more {#find-more}
@@ -96,4 +111,4 @@ Additionally, assuming we find a way to safely navigate the development and inte
   My full CV, including a complete publication list, is available here: <https://inamek.github.io/index>.
 
 ---
-If you’re interested in any of the above – whether from a digitalization, research, or AI-safety angle – feel free to reach out (<mike.kemani@ki.se> [research]; <mike.kemani@regionstockholm.se> [work]; <mikekemani@gmail.se> [private]).
+If you’re interested in any of the above – whether from a digitalization, research, or AI-safety angle – feel free to reach out (<mike.kemani@ki.se> [research]; <mike.kemani@regionstockholm.se> [work]; <mikekemani@gmail.com> [private]).
