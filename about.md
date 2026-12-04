@@ -80,7 +80,7 @@ I support and facilitate the implementation of **clinical AI and digital applica
 
 **Ongoing research** (as co-supervisor of doctoral projects)  
   - **Internet-based Acceptance and Commitment Therapy (ACT)** for longstanding pain in youth, including the co-creation of digital Pain Science Education (PSE) based on **Question-Based Learning (QBL)**.
-  - **AI-supported** and app-based stroke rehabilitation.
+  - **AI-supported** behavior change for physical activity after stroke, co-producing and feasibility-testing an LLM-based chatbot.
   - ACT for **Subjective Cognitive Decline (SCD)**.
 
 **AI ethics and AI safety**  
