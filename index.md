@@ -262,6 +262,10 @@ R Hanafi: Date of registration, 2021/02/11, Department of Health Promoting Scien
 
 M Gyllenhammar: Date of registration, 2022/11/10, Department of Neurobiology, Care Sciences and Society (NVS), Karolinska Institutet. Title of doctoral project: *Evaluation of a Psychological Intervention Tailored for Patients with Early Cognitive Impairment*. Main Supervisor: U Ekman, Department of Neurobiology, Care Sciences and Society (NVS), Karolinska Institutet.
 
+S Amerson: Date of registration, 2026/08/17, Division of Physiotherapy, Department of Neurobiology, Care Sciences and Society (NVS), Karolinska Institutet. Title of doctoral project: *Advancing physiotherapy with AI-supported behaviour change for physical activity: development and evaluation in post-stroke rehabilitation*. Main Supervisor: D Moulaee Conradsson, Division of Physiotherapy, Department of Neurobiology, Care Sciences and Society (NVS), Karolinska Institutet.
+
+A Bell: Date of registration, 2026/10/09, Department of Clinical Neuroscience, Karolinska Institutet. Title of doctoral project: *Improving psychological interventions for adolescents with chronic pain: The role of parents and pain science education*. Main Supervisor: C Gentili, Department of Clinical Neuroscience, Karolinska Institutet.
+
 **PhD candidates supervised for thesis defence, serving as co-supervisor**  
 U Wallbing: Date of thesis defence, 2022/09/09, Institute of Health and Care Sciences, Sahlgrenska Academy, University of Gothenburg. Thesis title: *Help Overcoming Pain Early (HOPE) - a person-centred intervention for adolescents with chronic pain in a school setting*. Main Supervisor: S Nilsson, Institute of Health and Care Sciences, Sahlgrenska Academy, University of Gothenburg. Link to dissertation: <https://hdl.handle.net/2077/71514>
 
@@ -280,7 +284,9 @@ J Holmgren: Date of thesis defence, 2022/05/20, Department of Clinical Neurosien
 ### In manuscript
 1. <B>Kemani M</B>, Gentili C, Holmström L, Rydwik E, Oksanen A, Nygren-Bonnier M, Bragesjö M. Psychological symptoms, insomnia and burnout in hospital personnel over one year during the COVID-19 pandemic: a single-center longitudinal latent class study
 
-2. Åström J, <B>Kemani M</B>, Ekman U. Taking pain into consideration in patients with Post COVID-19 - its relation to daily functioning and patient sub-groups.
+2. Zetterberg H, Ernest C, Brisby H, Fock B, Fors A, Karlsson E, <B>Kemani M</B>, Nijs J, Sjulsson I, Lundberg M. Get Back: A Digital Person-Centered Rehabilitation Program to Increase Physical Activity After Lumbar Spinal Stenosis Surgery: Protocol for a Multicenter Randomized Controlled Trial.
+
+3. Levin M, Arch J, Lappalainen R, Chong C, <B>Kemani M</B>, Johansson R, Martin S, Bricker J (author order TBD). Artificial Intelligence in Contextual Behavioral Science: A Guiding Framework for Research.
 
 ### Under Review
 1. Liljebo T, Norlin A-K, <B>Kemani MK</B>, Jonsjö M, Schmidt PT, Lindfors PJ, Störsrud, Andreasson A. Nutrient intake, diets and supplement use, gastrointestinal symptoms and fatigue: A cross-sectional study comparing patients with persistent fatigue to patients with IBS and non-fatigued controls.
