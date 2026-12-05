@@ -62,7 +62,7 @@
 
 - HT26, AI Ethics: <a href="https://liu.se/en/education/course/721g28">Ethics of Artificial Intelligence, 7.5 credits</a>
 - VT27, Basics in Cybersecurity: <a href="https://cybersakerhet-grund.ida.liu.se/">Cybersäkerhet - grunder och medvetenhet, 2 credits</a>
-- VT27, Basics in Machine Learning: Grunderna i maskininlärning, 3 credits
+- VT27, Basics in Machine Learning: <a href="https://liu.se/en/education/course/ete370">Grunderna i maskininlärning, 3 credits</a>
 
 ### Completed courses
 
