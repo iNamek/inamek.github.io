@@ -60,7 +60,7 @@
 **Associate professor (docent), licensed clinical psychologist, PhD**  
 Stockholm, Sweden  
 
-I work as an operations developer (verksamhetsutvecklare) at **Karolinska University Hospital**, focusing on clinical digitalization and AI. My role sits at the intersection between the clinical units and the hospital's IT organization, translating clinical needs into solutions, with the goal of implementations that create real value for healthcare professionals and patients.
+I work as an operations developer (verksamhetsutvecklare) at **Karolinska University Hospital**, within the Theme Women's Health and Allied Health Professionals, focusing on clinical digitalization and AI. My role sits at the intersection between the clinical units and the hospital's IT organization, translating clinical needs into solutions, with the goal of implementations that create real value for patients and for healthcare professionals, including nursing, medical and allied health staff.
 
 I have a research affiliation at the Department of Clinical Neuroscience at <a href="https://ki.se/en/people/mike-kemani">**Karolinska Institutet**</a>, where my research focuses on digital and behavioral interventions in healthcare, and I currently co-supervise doctoral projects on internet-based treatment for chronic pain in youth and AI-supported stroke rehabilitation.
 
