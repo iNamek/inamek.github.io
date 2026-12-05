@@ -144,7 +144,6 @@
 #### Other
 
 - Sink: A Memoir, Joseph Earl Thomas: <a href="https://www.goodreads.com/book/show/61237136">Goodreads</a>
-
 - När jag inte hade nåt, Ison Glasgow: <a href="https://www.goodreads.com/book/show/23282969">Goodreads</a>
 - Inför Gud och kniven är vi alla lika, Henrik Bergendahl: <a href="https://www.goodreads.com/book/show/56784551">Goodreads</a>
 
