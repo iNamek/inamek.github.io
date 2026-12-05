@@ -171,3 +171,12 @@ A curated and growing collection of resources on AI, AI safety, philosophy and r
 - <a href="https://www.elementsofai.com/">Elements of AI</a>: a free course in which part 1 covers the basics of AI, and part 2 gets into Python programming and touches on the applied aspects of developing AI systems.
 
 For courses I'm taking or have completed, see my [Learning page](/learning).
+
+<script>
+  document.querySelectorAll('a[href^="http"]').forEach(a => {
+    if (a.hostname !== location.hostname) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  });
+</script>

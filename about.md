@@ -112,3 +112,12 @@ These are the questions that currently drive my reading and thinking:
 
 ---
 If you’re interested in any of the above – whether from a digitalization, research, or AI-safety angle – feel free to reach out (<mike.kemani@ki.se> [research]; <mike.kemani@regionstockholm.se> [work]; <mikekemani@gmail.com> [private]).
+
+<script>
+  document.querySelectorAll('a[href^="http"]').forEach(a => {
+    if (a.hostname !== location.hostname) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  });
+</script>

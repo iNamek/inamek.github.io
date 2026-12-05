@@ -184,3 +184,11 @@
 ## Selected reviews {#reviews}
 
 - <a href="https://thezvi.substack.com/p/book-review-if-anyone-builds-it-everyone">Review of "If Anyone Builds It, Everyone Dies" (Yudkowsky & Soares, 2025); The Zvi Substack</a>
+<script>
+  document.querySelectorAll('a[href^="http"]').forEach(a => {
+    if (a.hostname !== location.hostname) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  });
+</script>

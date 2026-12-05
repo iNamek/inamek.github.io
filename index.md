@@ -485,3 +485,12 @@ J Holmgren: Date of thesis defence, 2022/05/20, Department of Clinical Neurosien
     </tbody>
   </table>
 </div>
+
+<script>
+  document.querySelectorAll('a[href^="http"]').forEach(a => {
+    if (a.hostname !== location.hostname) {
+      a.target = '_blank';
+      a.rel = 'noopener';
+    }
+  });
+</script>
