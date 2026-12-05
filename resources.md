@@ -50,101 +50,125 @@
 <nav class="page-nav">
   Resources menu:
   <a href="#websites">Websites</a> ·
-  <a href="#forums">Forums & Communities</a> ·
+  <a href="#forums">Forums</a> ·
+  <a href="#organizations">Organizations</a> ·
+  <a href="#blogs">Blogs</a> ·
   <a href="#podcasts">Podcasts</a> ·
   <a href="#writings">Writings</a> ·
-  <a href="#blogs">Blogs</a> ·
-  <a href="#learning">Courses and learning resources</a> ·
+  <a href="#learning">Courses</a>
 </nav>
 
 # Resources
 
-Under Construction! A developing collection of links to resources I find useful or interesting.
+A curated and growing collection of resources on AI, AI safety, philosophy and related topics that I find useful or interesting.
 
 ---
 
 ## Websites {#websites}
 
-**AI companies**<br>
-***The major players***<br>
-<a href="https://www.anthropic.com/">Anthropic (Board of directors, Dario Amodei, Daniela Amodei, Yasmin Razavi, Jay Kreps, and Reed Hastings)</a><br>
-<a href="https://deepmind.google">Google Deep Mind (CEO, Demis Hassabis)</a><br>
-<a href="https://ai.meta.com/">Meta AI (CEO, Mark Zuckerberg)</a><br>
-<a href="https://openai.com/sv-SE/">OpenAI (CEO, Sam Altman)</a><br>
-<a href="https://x.ai/">xAI (CEO Elon Musk)</a>
+### AI companies
 
-***Companies focusing specifically on AI safety***<br>
-<a href="https://www.conjecture.dev/">Conjecture (Connor Leahy)</a><br>
-<a href="https://ssi.inc/">Safe Superintelligence (Ilya Sutskever)</a><br>
+#### The major players
 
-**People**<br>
-<a href="https://mila.quebec/en/directory/yoshua-bengio">Yoshua Bengio</a><br>
-<a href="https://nickbostrom.com/">Nick Bostrom</a><br>
-<a href="https://consc.net/">David Chalmers</a><br>
-<a href="https://paulfchristiano.com/">Paul Christiano</a><br>
-<a href="https://www.quinnslobodian.com/">Quinn Slobodian</a><br>
+- <a href="https://www.anthropic.com/">Anthropic (CEO, Dario Amodei)</a>
+- <a href="https://deepmind.google/">Google DeepMind (CEO, Demis Hassabis)</a>
+- <a href="https://ai.meta.com/">Meta AI (CEO, Mark Zuckerberg)</a>
+- <a href="https://openai.com/">OpenAI (CEO, Sam Altman)</a>
+- <a href="https://x.ai/">xAI (CEO, Elon Musk)</a>
 
-## Forums, Communities & Organisations {#forums}
-<a href="https://www.alignmentforum.org/">Aligment Forum</a><br>
-<a href="https://www.astralcodexten.com/">Astral Codex Ten (Scott Alexander)</a><br>
-<a href="https://www.lesswrong.com/">Less Wrong</a><br>
-<a href="https://www.overcomingbias.com/">Overcoming Bias (Robin Hanson)</a><br>
-<a href="https://lethalintelligence.ai/">Lethal Itelligence: A site covering the potential lethal dangers of upcoming Autonomous and General Artificial Intelligence systems (AGI)</a><br>
-<a href="https://safe.ai/">Center for AI Safety (CAIS)</a><br>
-<a href="https://pauseai.se/xrisk">Pause AI Global: Ideell organisation som syftar till att mildra riskerna med AI</a><br>
-<a href="https://incidentdatabase.ai/cite/1152/">The AI Incident Database is dedicated to indexing the collective history of harms or near harms realized in the real world by the deployment of artificial intelligence systems.</a><br>
+#### Companies focusing specifically on AI safety
+
+- <a href="https://www.conjecture.dev/">Conjecture (Connor Leahy)</a>
+- <a href="https://ssi.inc/">Safe Superintelligence (Ilya Sutskever)</a>
+
+### People
+
+- <a href="https://mila.quebec/en/directory/yoshua-bengio">Yoshua Bengio</a>
+- <a href="https://nickbostrom.com/">Nick Bostrom</a>
+- <a href="https://consc.net/">David Chalmers</a>
+- <a href="https://paulfchristiano.com/">Paul Christiano</a>
+- <a href="https://www.quinnslobodian.com/">Quinn Slobodian</a>
+
+## Forums & communities {#forums}
+
+- <a href="https://www.alignmentforum.org/">Alignment Forum</a>
+- <a href="https://www.lesswrong.com/">LessWrong</a>
+
+## Organizations {#organizations}
+
+- <a href="https://safe.ai/">Center for AI Safety (CAIS)</a>
+- <a href="https://intelligence.org/">Machine Intelligence Research Institute (MIRI)</a>
+- <a href="https://metr.org/">METR</a>: evaluating the capabilities and risks of frontier AI systems
+- <a href="https://www.apolloresearch.ai/">Apollo Research</a>: research on deceptive and scheming behavior in AI systems
+- <a href="https://www.aisi.gov.uk/">UK AI Security Institute (AISI)</a>
+- <a href="https://pauseai.info/">PauseAI Global</a>: a non-profit organization working to mitigate the risks of AI
+- <a href="https://pauseai.se/">PauseAI Sverige</a>: the Swedish chapter of PauseAI
+- <a href="https://incidentdatabase.ai/">The AI Incident Database</a>: indexing the collective history of harms or near harms realized in the real world by the deployment of artificial intelligence systems
+- <a href="https://lethalintelligence.ai/">Lethal Intelligence</a>: a site covering the potential lethal dangers of upcoming autonomous and general artificial intelligence systems (AGI)
+
+## Blogs {#blogs}
+
+- <a href="https://www.astralcodexten.com/">Astral Codex Ten (Scott Alexander)</a>
+- <a href="https://www.overcomingbias.com/">Overcoming Bias (Robin Hanson)</a>
+- <a href="https://aiguide.substack.com/">AI: A Guide for Thinking Humans (Melanie Mitchell)</a>
+- <a href="https://www.aipanic.news/">AI Panic (Nirit Weiss-Blatt)</a>
+- <a href="https://thezvi.substack.com/">Don't Worry About the Vase (Zvi Mowshowitz)</a>
 
 ## Podcasts {#podcasts}
 
-**AI safety & risk**<br>
-<a href="https://open.spotify.com/show/2HwW0U4nTGjQbqm4dZpXxD">AXRP - the AI X-risk Research Podcast (Daniel Filan)</a><br>
-<a href="https://open.spotify.com/show/012ewyJUV46EXjY2RSsgXG">The Bayesian Conspiracy (Eneasz Brodski & Steven Zuber)</a><br>
-<a href="https://open.spotify.com/show/4v2mFQwcDa8vQvCnYceCfs">Doom Debates (Liron Shapira)</a><br>
-<a href="https://open.spotify.com/show/7aa36bNr6gzS22uUfZep1V">For Humanity: An AI Risk Podcast (John Sherman)</a><br>
-<a href="https://open.spotify.com/show/2Op1WO3gwVwCrYHg4eoGyP?si=137b39f2cd694d0f">Future of Life Institute Podcast (Gus Docker)</a><br>
-<a href="https://open.spotify.com/show/7vqBzO0ejqiLiXyTECEeBY">LessWrong (Curated & Popular)</a><br>
+### AI safety & risk
 
-**AI: technology, research & industry**<br>
-<a href="https://open.spotify.com/show/0mhkw4zx8ObrDc2r1zN0A1">AI Pod (Wes Roth & Dylan Curious)</a><br>
-<a href="https://open.spotify.com/show/7z6xGzWQosx3346tpscfQc">AI Sweden Podcast</a><br>
-<a href="https://open.spotify.com/show/6xwNdR1L1jtB5XP8SRx0v3">The Builders (Walter Isaacson)</a><br>
-<a href="https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk">The Cognitive Revolution (Nathan Labenz)</a><br>
-<a href="https://open.spotify.com/show/4JH4tybY1zX6e5hjCwU6gF">Dwarkesh Podcast (Dwarkesh Patel)</a><br>
-<a href="https://open.spotify.com/show/39fjU5Q5L5UecTCRMeqjwb">Google DeepMind: The Podcast (Hannah Fry)</a><br>
-<a href="https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT">Hard Fork (Kevin Roose & Casey Newton)</a><br>
-<a href="https://open.spotify.com/show/02e6PZeIOdpmBGT9THuzwR">Machine Learning Street Talk (Tim Scarfe)</a><br>
-<a href="https://open.spotify.com/show/5Y1NyT6srGx38f5LINbH6c">Moonshots (Peter Diamandis)</a><br>
+- <a href="https://open.spotify.com/show/2HwW0U4nTGjQbqm4dZpXxD">AXRP - the AI X-risk Research Podcast (Daniel Filan)</a>
+- <a href="https://open.spotify.com/show/012ewyJUV46EXjY2RSsgXG">The Bayesian Conspiracy (Eneasz Brodski & Steven Zuber)</a>
+- <a href="https://open.spotify.com/show/4v2mFQwcDa8vQvCnYceCfs">Doom Debates (Liron Shapira)</a>
+- <a href="https://open.spotify.com/show/7aa36bNr6gzS22uUfZep1V">For Humanity: An AI Risk Podcast (John Sherman)</a>
+- <a href="https://open.spotify.com/show/2Op1WO3gwVwCrYHg4eoGyP">Future of Life Institute Podcast (Gus Docker)</a>
+- <a href="https://open.spotify.com/show/7vqBzO0ejqiLiXyTECEeBY">LessWrong (Curated & Popular)</a>
 
-**Society & long-form interviews**<br>
-<a href="https://open.spotify.com/show/2WzJwXWBDnn4iZ7odKwDib">80,000 Hours Podcast (80,000 Hours)</a><br>
-<a href="https://open.spotify.com/show/6wVeXmXdT9nh5QKiZxPSmy">The Daily (The New York Times)</a><br>
-<a href="https://open.spotify.com/show/7iQXmUT7XGuZSzAMjoNWlX">The Diary of a CEO (Steven Bartlett)</a><br>
-<a href="https://open.spotify.com/show/3oB5noYIwEB2dMAREj2F7S">The Ezra Klein Show (Ezra Klein)</a><br>
-<a href="https://open.spotify.com/show/6bmhSFLKtApYClEuSH8q42">Interesting Times (Ross Douthat)</a><br>
-<a href="https://open.spotify.com/show/6ZAA1TZMMN2fcv2eyT0WuB">Lex Fridman Podcast (Lex Fridman)</a><br>
+### AI: technology, research & industry
 
-**Philosophy & ideas**<br>
-<a href="https://open.spotify.com/show/335M69SVQoK7hWKgxe76iL">Mind Chat (Philip Goff & Keith Frankish)</a><br>
-<a href="https://open.spotify.com/show/6UmBytzR58EY4hN1jzQG2o">Philosophy Bites (David Edmonds & Nigel Warburton)</a><br>
-<a href="https://open.spotify.com/show/033SUUlFZocpDYls3H8BQj">Philosophy, Programs, and Prompts (Casey Hart & Carl Brown)</a><br>
-<a href="https://open.spotify.com/show/4gL14b92xAErofYQA7bU4e">Theories of Everything (Curt Jaimungal)</a><br>
+- <a href="https://open.spotify.com/show/0mhkw4zx8ObrDc2r1zN0A1">AI Pod (Wes Roth & Dylan Curious)</a>
+- <a href="https://open.spotify.com/show/7z6xGzWQosx3346tpscfQc">AI Sweden Podcast</a>
+- <a href="https://open.spotify.com/show/6xwNdR1L1jtB5XP8SRx0v3">The Builders (Walter Isaacson)</a>
+- <a href="https://open.spotify.com/show/6yHyok3M3BjqzR0VB5MSyk">The Cognitive Revolution (Nathan Labenz)</a>
+- <a href="https://open.spotify.com/show/4JH4tybY1zX6e5hjCwU6gF">Dwarkesh Podcast (Dwarkesh Patel)</a>
+- <a href="https://open.spotify.com/show/39fjU5Q5L5UecTCRMeqjwb">Google DeepMind: The Podcast (Hannah Fry)</a>
+- <a href="https://open.spotify.com/show/44fllCS2FTFr2x2kjP9xeT">Hard Fork (Kevin Roose & Casey Newton)</a>
+- <a href="https://open.spotify.com/show/02e6PZeIOdpmBGT9THuzwR">Machine Learning Street Talk (Tim Scarfe)</a>
+- <a href="https://open.spotify.com/show/5Y1NyT6srGx38f5LINbH6c">Moonshots (Peter Diamandis)</a>
 
-**Economy & personal finance**<br>
-<a href="https://open.spotify.com/show/11ktWYpzznMCpvGtXsiYxE">Money For Couples (Ramit Sethi)</a><br>
-<a href="https://open.spotify.com/show/2l01lGyIh9xodneIV37dD3">The Psychology of Money (Morgan Housel)</a><br>
+### Society & long-form interviews
 
-## Miscellaneous Writings on AI {#writings}
-<a href="https://ai-2027.com/">AI 2027; Daniel Kokatajlo, Scott Alexander, Thomas Larsen, Eli Lifland & Romeo Dean</a><br>
-<a href="https://darioamodei.com/essay/machines-of-loving-grace">Machines of Loving Grace; Dario Amodei</a><br>
-<a href="https://www.darioamodei.com/essay/the-adolescence-of-technology">The Adolescence of Technology; Dario Amodei</a><br>
-<a href="https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/">Child’s Play - Tech’s new generation and the end of thinking; Sam Kriss</a><br>
-<a href="https://gwern.net/doc/ai/nn/1993-olazaran.pdf">A Sociological History of the Neural Network Controversy; Mikel Olazaran</a><br>
+- <a href="https://open.spotify.com/show/2WzJwXWBDnn4iZ7odKwDib">80,000 Hours Podcast (80,000 Hours)</a>
+- <a href="https://open.spotify.com/show/6wVeXmXdT9nh5QKiZxPSmy">The Daily (The New York Times)</a>
+- <a href="https://open.spotify.com/show/7iQXmUT7XGuZSzAMjoNWlX">The Diary of a CEO (Steven Bartlett)</a>
+- <a href="https://open.spotify.com/show/3oB5noYIwEB2dMAREj2F7S">The Ezra Klein Show (Ezra Klein)</a>
+- <a href="https://open.spotify.com/show/6bmhSFLKtApYClEuSH8q42">Interesting Times (Ross Douthat)</a>
+- <a href="https://open.spotify.com/show/6ZAA1TZMMN2fcv2eyT0WuB">Lex Fridman Podcast (Lex Fridman)</a>
 
-## Blogs on AI {#blogs}
-<a href="https://aiguide.substack.com/?utm_source=homepage_recommendations&utm_campaign=1940878">AI: A Guide for Thinking Humans; Melanie Mitchell</a><br>
-<a href="https://www.aipanic.news/">AI Panic; Nirit Weiss-Blatt</a><br>
+### Philosophy & ideas
+
+- <a href="https://open.spotify.com/show/335M69SVQoK7hWKgxe76iL">Mind Chat (Philip Goff & Keith Frankish)</a>
+- <a href="https://open.spotify.com/show/6UmBytzR58EY4hN1jzQG2o">Philosophy Bites (David Edmonds & Nigel Warburton)</a>
+- <a href="https://open.spotify.com/show/033SUUlFZocpDYls3H8BQj">Philosophy, Programs, and Prompts (Casey Hart & Carl Brown)</a>
+- <a href="https://open.spotify.com/show/4gL14b92xAErofYQA7bU4e">Theories of Everything (Curt Jaimungal)</a>
+
+### Economy & personal finance
+
+- <a href="https://open.spotify.com/show/11ktWYpzznMCpvGtXsiYxE">Money For Couples (Ramit Sethi)</a>
+- <a href="https://open.spotify.com/show/2l01lGyIh9xodneIV37dD3">The Psychology of Money (Morgan Housel)</a>
+
+## Writings on AI {#writings}
+
+- <a href="https://ai-2027.com/">AI 2027 (Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland & Romeo Dean)</a>
+- <a href="https://darioamodei.com/essay/machines-of-loving-grace">Machines of Loving Grace (Dario Amodei)</a>
+- <a href="https://www.darioamodei.com/essay/the-adolescence-of-technology">The Adolescence of Technology (Dario Amodei)</a>
+- <a href="https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/">Child's Play: Tech's new generation and the end of thinking (Sam Kriss)</a>
+- <a href="https://gwern.net/doc/ai/nn/1993-olazaran.pdf">A Sociological History of the Neural Network Controversy (Mikel Olazaran)</a>
 
 ## Courses and learning resources {#learning}
 
-**Courses and learning resources**<br>
-<a href="https://www.elementsofai.se/">Elements of AI: course, in which part 1 covers the basics of AI, and part 2 gets into Python programming and touches on the applied aspects of developing AI-systems.</a><br>
+- <a href="https://www.elementsofai.com/">Elements of AI</a>: a free course in which part 1 covers the basics of AI, and part 2 gets into Python programming and touches on the applied aspects of developing AI systems.
+- <a href="https://education.ki.se/bachelors-masters-studies/programmes-and-courses/applied-artificial-intelligence-ai-in-healthcare">Applied Artificial Intelligence (AI) in Healthcare</a>: a course at Karolinska Institutet (15 credits) on the use of AI in healthcare.
+
+For courses I'm taking or have completed, see my [Learning page](/learning).

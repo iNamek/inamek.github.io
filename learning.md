@@ -68,7 +68,7 @@
 
 - 2026, Building AI (Elements of AI), Linköping University, 2 credits: <a href="https://buildingai.elementsofai.com/">Course site</a>
 - 2026, Introduction to AI (Elements of AI), Linköping University, 2 credits: <a href="https://www.elementsofai.com/">Course site</a>
-- 2024, Applied artificial intelligence (AI) in healthcare, Karolinska Institutet, 15 credits
+- 2024, Applied artificial intelligence (AI) in healthcare, Karolinska Institutet, 15 credits: <a href="https://education.ki.se/bachelors-masters-studies/programmes-and-courses/applied-artificial-intelligence-ai-in-healthcare">Course site</a>
 
 ## Books {#books}
 
