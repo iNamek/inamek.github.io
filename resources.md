@@ -169,6 +169,5 @@ A curated and growing collection of resources on AI, AI safety, philosophy and r
 ## Courses and learning resources {#learning}
 
 - <a href="https://www.elementsofai.com/">Elements of AI</a>: a free course in which part 1 covers the basics of AI, and part 2 gets into Python programming and touches on the applied aspects of developing AI systems.
-- <a href="https://education.ki.se/bachelors-masters-studies/programmes-and-courses/applied-artificial-intelligence-ai-in-healthcare">Applied Artificial Intelligence (AI) in Healthcare</a>: a course at Karolinska Institutet (15 credits) on the use of AI in healthcare.
 
 For courses I'm taking or have completed, see my [Learning page](/learning).
