@@ -130,6 +130,7 @@
 - Från världskrig till nätkrig: Hundra år som formade internet, Jonathan Lundberg: <a href="https://www.goodreads.com/book/show/59463969">Goodreads</a>
 - Confidence Man: The Making of Donald Trump and the Breaking of America, Maggie Haberman: <a href="https://www.goodreads.com/book/show/60387898">Goodreads</a>
 - Too Much and Never Enough: How My Family Created the World's Most Dangerous Man, Mary L. Trump: <a href="https://www.goodreads.com/book/show/54114950">Goodreads</a>
+- Disloyal: The True Story of the Former Personal Attorney to President Donald J. Trump, Michael Cohen: <a href="https://www.goodreads.com/book/show/54916250">Goodreads</a>
 - Fire and Fury: Inside the Trump White House, Michael Wolff: <a href="https://www.goodreads.com/book/show/36595101">Goodreads</a>
 
 #### Personal, work, health & money
@@ -164,21 +165,27 @@
 - Artificial Condition (The Murderbot Diaries, #2), Martha Wells: <a href="https://www.goodreads.com/book/show/36223860">Goodreads</a>
 - All Systems Red (The Murderbot Diaries, #1), Martha Wells: <a href="https://www.goodreads.com/book/show/32758901">Goodreads</a>
 - The City We Became (Great Cities, #1), N.K. Jemisin: <a href="https://www.goodreads.com/book/show/42074525">Goodreads</a>
+- Ready Player Two (Ready Player One, #2), Ernest Cline: <a href="https://www.goodreads.com/book/show/26082916">Goodreads</a>
 - To Sleep in a Sea of Stars (Fractalverse, #1), Christopher Paolini: <a href="https://www.goodreads.com/book/show/48829708">Goodreads</a>
 - The Obelisk Gate (The Broken Earth, #2), N.K. Jemisin: <a href="https://www.goodreads.com/book/show/26228034">Goodreads</a>
+- The Calculating Stars (Lady Astronaut Universe, #1), Mary Robinette Kowal: <a href="https://www.goodreads.com/book/show/33080122">Goodreads</a>
 - The Fifth Season (The Broken Earth, #1), N.K. Jemisin: <a href="https://www.goodreads.com/book/show/19161852">Goodreads</a>
 - Provenance (Imperial Radch), Ann Leckie: <a href="https://www.goodreads.com/book/show/25353286">Goodreads</a>
+- Blackfish City, Sam J. Miller: <a href="https://www.goodreads.com/book/show/35068768">Goodreads</a>
+- A Deepness in the Sky (Zones of Thought, #2), Vernor Vinge: <a href="https://www.goodreads.com/book/show/226004">Goodreads</a>
 
 #### Crime & thrillers
 
 - Kriget (Klanenserien, #2), Pascal Engman: <a href="https://www.goodreads.com/book/show/247661876">Goodreads</a>
 - Klanen (Klanenserien, #1), Pascal Engman: <a href="https://www.goodreads.com/book/show/235764852">Goodreads</a>
+- The Yiddish Policemen's Union, Michael Chabon: <a href="https://www.goodreads.com/book/show/16703">Goodreads</a>
 
 #### Literary fiction
 
 - The Disappearers, Marlon James: <a href="https://www.goodreads.com/book/show/247031766-the-disappearers">Goodreads</a>
 - Tomorrow, and Tomorrow, and Tomorrow, Gabrielle Zevin: <a href="https://www.goodreads.com/book/show/58784475">Goodreads</a>
 - Girl, Woman, Other, Bernardine Evaristo: <a href="https://www.goodreads.com/book/show/41081373">Goodreads</a>
+- A Little Life, Hanya Yanagihara: <a href="https://www.goodreads.com/book/show/22822858">Goodreads</a>
 - Homegoing, Yaa Gyasi: <a href="https://www.goodreads.com/book/show/27071490">Goodreads</a>
 
 ## Selected reviews {#reviews}
