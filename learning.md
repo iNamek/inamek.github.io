@@ -82,7 +82,7 @@
 <summary><strong>On my reading list</strong></summary>
 
 - The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence, Kevin Roose: <a href="https://www.goodreads.com/book/show/245645193">Goodreads</a>
-- Inkokt ruda, Klas Östergren: <a href="https://www.goodreads.com/search?q=inkokt+ruda">Goodreads (search)</a>
+- Inkokt ruda, Klas Östergren: <a href="https://www.goodreads.com/book/show/258083044">Goodreads</a>
 - Sagan om den stora datamaskinen (The Tale of the Big Computer), Hannes Alfvén (as Olof Johannesson): <a href="https://www.goodreads.com/book/show/8649183">Goodreads</a>
 
 </details>
