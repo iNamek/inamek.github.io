@@ -74,9 +74,18 @@
 
 ### Currently reading
 
-- Doing Good Better: How Effective Altruism Can Help You Make a Difference, William MacAskill: <a href="https://www.goodreads.com/book/show/23398748-doing-good-better">Goodreads</a>
 - Conspiracy: Why the Rational Believe the Irrational, Michael Shermer: <a href="https://www.goodreads.com/book/show/61857147-conspiracy">Goodreads</a>
 - Reality+: Virtual Worlds and the Problems of Philosophy, David Chalmers: <a href="https://www.goodreads.com/book/show/58085215-reality">Goodreads</a>
+- Interbehaviorism: A Comprehensive Guide to the Foundations of Kantor's Theory and Its Applications for Modern Behavior Analysis, Linda J. Hayes & Mitch J. Fryling: <a href="https://www.goodreads.com/book/show/74345724">Goodreads</a>
+
+<details markdown="1">
+<summary><strong>On my reading list</strong></summary>
+
+- The AGI Chronicles: The Inside Story of the Race to Create an Artificial Superintelligence, Kevin Roose: <a href="https://www.goodreads.com/book/show/245645193">Goodreads</a>
+- Inkokt ruda, Klas Östergren: <a href="https://www.goodreads.com/search?q=inkokt+ruda">Goodreads (search)</a>
+- Sagan om den stora datamaskinen (The Tale of the Big Computer), Hannes Alfvén (as Olof Johannesson): <a href="https://www.goodreads.com/book/show/8649183">Goodreads</a>
+
+</details>
 
 ### Read (2018–2026; non-fiction)
 
