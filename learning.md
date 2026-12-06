@@ -171,8 +171,9 @@
 - The Calculating Stars (Lady Astronaut Universe, #1), Mary Robinette Kowal: <a href="https://www.goodreads.com/book/show/33080122">Goodreads</a>
 - The Fifth Season (The Broken Earth, #1), N.K. Jemisin: <a href="https://www.goodreads.com/book/show/19161852">Goodreads</a>
 - Provenance (Imperial Radch), Ann Leckie: <a href="https://www.goodreads.com/book/show/25353286">Goodreads</a>
-- Blackfish City, Sam J. Miller: <a href="https://www.goodreads.com/book/show/35068768">Goodreads</a>
 - A Deepness in the Sky (Zones of Thought, #2), Vernor Vinge: <a href="https://www.goodreads.com/book/show/226004">Goodreads</a>
+- Blackfish City, Sam J. Miller: <a href="https://www.goodreads.com/book/show/35068768">Goodreads</a>
+- A Fire Upon the Deep (Zones of Thought, #1), Vernor Vinge: <a href="https://www.goodreads.com/book/show/77711">Goodreads</a>
 
 #### Crime & thrillers
 
@@ -187,6 +188,49 @@
 - Girl, Woman, Other, Bernardine Evaristo: <a href="https://www.goodreads.com/book/show/41081373">Goodreads</a>
 - A Little Life, Hanya Yanagihara: <a href="https://www.goodreads.com/book/show/22822858">Goodreads</a>
 - Homegoing, Yaa Gyasi: <a href="https://www.goodreads.com/book/show/27071490">Goodreads</a>
+
+<details markdown="1">
+<summary><strong>Earlier favorites (read before 2018; fiction)</strong></summary>
+
+#### Science fiction & fantasy
+
+- The Power, Naomi Alderman: <a href="https://www.goodreads.com/book/show/29751398">Goodreads</a>
+- Ready Player One (Ready Player One, #1), Ernest Cline: <a href="https://www.goodreads.com/book/show/9969571">Goodreads</a>
+- Binti (Binti, #1), Nnedi Okorafor: <a href="https://www.goodreads.com/book/show/25667918">Goodreads</a>
+- Death's End (Remembrance of Earth's Past, #3), Liu Cixin: <a href="https://www.goodreads.com/book/show/25735618">Goodreads</a>
+- The Dark Forest (Remembrance of Earth's Past, #2), Liu Cixin: <a href="https://www.goodreads.com/book/show/23168817">Goodreads</a>
+- The City & the City, China Miéville: <a href="https://www.goodreads.com/book/show/4703581">Goodreads</a>
+- The Handmaid's Tale, Margaret Atwood: <a href="https://www.goodreads.com/book/show/38447">Goodreads</a>
+- The Three-Body Problem (Remembrance of Earth's Past, #1), Liu Cixin: <a href="https://www.goodreads.com/book/show/20518872">Goodreads</a>
+- Ancillary Mercy (Imperial Radch, #3), Ann Leckie: <a href="https://www.goodreads.com/book/show/23533039">Goodreads</a>
+- Station Eleven, Emily St. John Mandel: <a href="https://www.goodreads.com/book/show/20170404">Goodreads</a>
+- Acceptance (Southern Reach, #3), Jeff VanderMeer: <a href="https://www.goodreads.com/book/show/18077752">Goodreads</a>
+- Authority (Southern Reach, #2), Jeff VanderMeer: <a href="https://www.goodreads.com/book/show/18077769">Goodreads</a>
+- Annihilation (Southern Reach, #1), Jeff VanderMeer: <a href="https://www.goodreads.com/book/show/17934530">Goodreads</a>
+- Ancillary Sword (Imperial Radch, #2), Ann Leckie: <a href="https://www.goodreads.com/book/show/20706284">Goodreads</a>
+- Ancillary Justice (Imperial Radch, #1), Ann Leckie: <a href="https://www.goodreads.com/book/show/17333324">Goodreads</a>
+- 2312, Kim Stanley Robinson: <a href="https://www.goodreads.com/book/show/11830394">Goodreads</a>
+- The Windup Girl, Paolo Bacigalupi: <a href="https://www.goodreads.com/book/show/6597651">Goodreads</a>
+- Solaris, Stanisław Lem: <a href="https://www.goodreads.com/book/show/95558">Goodreads</a>
+- Schismatrix, Bruce Sterling: <a href="https://www.goodreads.com/book/show/161297">Goodreads</a>
+
+#### Other
+
+- The Underground Railroad, Colson Whitehead: <a href="https://www.goodreads.com/book/show/30555488">Goodreads</a>
+- Here I Am, Jonathan Safran Foer: <a href="https://www.goodreads.com/book/show/31434269">Goodreads</a>
+- A Brief History of Seven Killings, Marlon James: <a href="https://www.goodreads.com/book/show/20893314">Goodreads</a>
+- Freedom, Jonathan Franzen: <a href="https://www.goodreads.com/book/show/7905092">Goodreads</a>
+- The New York Trilogy (New York Trilogy, #1-3), Paul Auster: <a href="https://www.goodreads.com/book/show/431">Goodreads</a>
+- The God of Small Things, Arundhati Roy: <a href="https://www.goodreads.com/book/show/9777">Goodreads</a>
+- Crime and Punishment, Fyodor Dostoevsky: <a href="https://www.goodreads.com/book/show/7144">Goodreads</a>
+- Bröderna Karamazov, Fyodor Dostoevsky: <a href="https://www.goodreads.com/book/show/21538260">Goodreads</a>
+- Idioten 2 (The Idiot #2), Fyodor Dostoevsky: <a href="https://www.goodreads.com/book/show/33939753">Goodreads</a>
+- Idioten 1 (The Idiot #1), Fyodor Dostoevsky: <a href="https://www.goodreads.com/book/show/33939721">Goodreads</a>
+- A Clockwork Orange, Anthony Burgess: <a href="https://www.goodreads.com/book/show/41817486">Goodreads</a>
+- Animal Farm, George Orwell: <a href="https://www.goodreads.com/book/show/7613">Goodreads</a>
+- The Trial, Franz Kafka: <a href="https://www.goodreads.com/book/show/17690">Goodreads</a>
+
+</details>
 
 ## Selected reviews {#reviews}
 
